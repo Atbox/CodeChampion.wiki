@@ -1,4 +1,4 @@
-The faster way is to use package controll, but if you don't have package controll, you can install manually:
+The faster way is to use package control, but if you don't have package control, you can install manually:
 
 1. Download: https://github.com/Atbox/CodeChampion/archive/master.zip
 2. Extract and rename `CodeChampion-master` to `Code Champion`
